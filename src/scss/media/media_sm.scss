@@ -480,6 +480,27 @@ img{
     max-width: 100%;
 }
 
+.plashki_news{
+    .blocks_wrapp{
+        &.column-1,
+        &.column-2{
+            .block{
+                flex-basis: 100%;
+                max-width: 100%;
+            }
+        }
+        &.column-3,
+        &.column-4,
+        &.column-5,
+        &.column-6{
+            .block{
+                flex-basis: calc((100% - 20px)/2);
+                max-width: calc((100% - 20px)/2);
+            }
+        }
+    }
+}
+
 .distribution{
 
     #id_88882.plashki_news,

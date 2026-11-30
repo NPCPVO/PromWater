@@ -6055,6 +6055,11 @@ $satis_light: #A9EDE2;
                     }
                 }
             }
+            .bg{
+                background-position: center;
+                background-size: cover;
+                background-repeat: no-repeat;
+            }
         }
         &.column-1{
             .block{

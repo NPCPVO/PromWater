@@ -97,3 +97,44 @@
         }
     }
 }
+
+.plashki_news{
+    .blocks_wrapp{
+        &.column-1{
+            .block{
+                flex-basis: 100%;
+                max-width: 100%;
+            }
+        }
+        &.column-2{
+            .block{
+                flex-basis: calc((100% - 20px)/2);
+                max-width: calc((100% - 20px)/2);
+            }
+        }
+        &.column-3{
+            .block{
+                flex-basis: calc((100% - 40px)/3);
+                max-width: calc((100% - 40px)/3);
+            }
+        }
+        &.column-4{
+            .block{
+                flex-basis: calc((100% - 60px)/4);
+                max-width: calc((100% - 60px)/4);
+            }
+        }
+        &.column-5{
+            .block{
+                flex-basis: calc((100% - 80px)/5);
+                max-width: calc((100% - 80px)/5);
+            }
+        }
+        &.column-6{
+            .block{
+                flex-basis: calc((100% - 100px)/6);
+                max-width: calc((100% - 100px)/6);
+            }
+        }
+    }
+}
