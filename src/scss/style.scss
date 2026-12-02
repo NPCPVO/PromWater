@@ -322,7 +322,7 @@ input[type="search"]::-webkit-search-results-decoration { display: none; }
     background-size: 18px;
     transition: .3s;
     padding-right: 30px;
-
+    max-width: 100%;
     &::-ms-expand {
         display: none;
     }
