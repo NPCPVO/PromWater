@@ -204,3 +204,19 @@
     }
 
 }
+
+.service-tabs--vertical {
+    &.gap-lg-5 {
+        gap: 1rem !important;
+    }
+
+    > .nav {
+        max-width: 180px;
+        min-width: 0;
+
+        > .btn {
+            white-space: normal;
+            overflow-wrap: anywhere;
+        }
+    }
+}
