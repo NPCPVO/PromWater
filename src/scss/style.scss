@@ -6029,6 +6029,9 @@ $satis_light: #A9EDE2;
         margin-bottom: 10px;
         gap: 20px;
         .block{
+            a{
+                text-decoration: none;
+            }
             .inside{
                 height: 100%;
                 padding: 20px;
