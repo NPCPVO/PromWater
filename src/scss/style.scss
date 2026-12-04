@@ -6802,6 +6802,33 @@ $satis_light: #A9EDE2;
             }
         }
     }
+
+    > #id_90438 {
+        .inside {
+            row-gap: 36px;
+        }
+
+        .block:first-child {
+            .inside > .img {
+                order: 1;
+            }
+
+            .text {
+                order: 2;
+            }
+        }
+
+        .text > p:last-child {
+            margin-top: 28px;
+        }
+    }
+
+    // Наше производство.
+    > #block_90384 {
+        .text-block > p:last-of-type {
+            margin-top: 32px;
+        }
+    }
 }
 
 
