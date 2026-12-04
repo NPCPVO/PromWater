@@ -586,5 +586,26 @@ body {
 
 }
 
+.zavod {
+    --zavod-section-space: 32px;
+    --zavod-title-size: 25px;
+    --zavod-hero-height: 440px;
+    --zavod-hero-title: 40px;
+    --zavod-hero-button: 260px;
+    --zavod-hero-button-gap: 12px;
+
+    > #block_90441 .text-block {
+        grid-template-columns: minmax(0, 1fr);
+
+        .btn {
+            min-width: 150px;
+        }
+    }
+
+    > #form .feed-back__from > .row {
+        row-gap: 12px;
+    }
+}
+
 
 

@@ -632,3 +632,65 @@ img{
     }
 
 }
+
+.zavod {
+    --zavod-section-space: 28px;
+    --zavod-title-size: 22px;
+    --zavod-hero-height: 420px;
+    --zavod-hero-title: 34px;
+    --zavod-hero-text: 18px;
+    --zavod-stat-size: 28px;
+    --zavod-form-padding: 24px 16px;
+
+    > #block_90370 .left > .gap-2 {
+        flex-direction: column;
+    }
+
+    > #id_90370 {
+        .inside {
+            min-height: 120px;
+            padding-inline: 8px;
+        }
+
+        .title span {
+            font-size: 14px !important;
+        }
+    }
+
+    > #id_90374 .title {
+        min-height: 0;
+    }
+
+    // В обеих карточках заголовок, фото и описание идут сверху вниз.
+    > #id_90438 {
+        .inside {
+            flex-direction: column;
+            flex-wrap: nowrap;
+            align-items: stretch;
+            gap: 16px;
+
+            > .title,
+            > .img,
+            > .text {
+                flex: 0 0 auto;
+            }
+        }
+
+        .block,
+        .block:nth-child(2) {
+            .inside > .img {
+                order: 1;
+            }
+
+            .text {
+                order: 2;
+            }
+        }
+    }
+
+    > #block_90448 .text-block > ul > li > img {
+        flex-basis: 44px !important;
+        width: 44px !important;
+        height: 44px !important;
+    }
+}

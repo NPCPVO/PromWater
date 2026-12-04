@@ -220,3 +220,34 @@
         }
     }
 }
+
+.zavod {
+    --zavod-hero-height: 480px;
+    --zavod-hero-title: 44px;
+    --zavod-hero-text: 20px;
+    --zavod-form-padding: 32px 24px;
+
+    > #block_90384 .left {
+        width: min(100%, 680px);
+    }
+
+    // Фото над списком проверок.
+    > #block_90448 {
+        display: block;
+        min-height: 0;
+
+        &::before {
+            position: relative;
+            inset: auto;
+            z-index: auto;
+            display: block;
+            width: 100%;
+            height: clamp(220px, 40vw, 360px);
+        }
+
+        .left {
+            width: 100%;
+            padding: 28px 0 !important;
+        }
+    }
+}

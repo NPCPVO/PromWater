@@ -132,3 +132,28 @@
     }
 }
 
+.zavod {
+    --zavod-section-space: 36px;
+    --zavod-title-size: 27px;
+    --zavod-hero-height: 520px;
+    --zavod-hero-title: 48px;
+    --zavod-hero-text: 22px;
+    --zavod-hero-button: 290px;
+    --zavod-hero-button-gap: 20px;
+    --zavod-stat-size: 34px;
+    --zavod-product-height: 0px;
+
+    > #block_90384 {
+        min-height: 460px;
+    }
+
+    > #block_90448 {
+        min-height: 400px;
+    }
+
+    // Колонки формы col-md-8 и col-md-4 занимают всю строку.
+    > #form .feed-back__from > .row {
+        column-gap: 0;
+    }
+}
+

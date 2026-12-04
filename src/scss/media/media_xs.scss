@@ -173,3 +173,36 @@
     }
 
 }
+.zavod {
+    --zavod-section-space: 24px;
+    --zavod-hero-title: 28px;
+    --zavod-hero-text: 16px;
+    --zavod-hero-button: 100%;
+    --zavod-stat-size: 25px;
+    --zavod-form-padding: 20px 14px;
+
+    > #block_90384 {
+        min-height: 0;
+
+        .left {
+            padding: 20px !important;
+        }
+
+        .text-block > p:last-of-type {
+            text-align: left;
+        }
+    }
+
+    > #block_90448 .text-block > ul > li {
+        gap: 10px !important;
+
+        h3 {
+            font-size: 17px !important;
+            line-height: 1.3 !important;
+        }
+    }
+
+    > #form .feed-back__from button[type="submit"] {
+        min-height: 44px;
+    }
+}
