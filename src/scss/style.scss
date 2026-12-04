@@ -6300,13 +6300,8 @@ $satis_light: #A9EDE2;
     --zavod-hero-text: 30px;
     --zavod-hero-button: 384px;
     --zavod-hero-button-gap: 94px;
-    --zavod-stats-columns: 4;
     --zavod-stat-size: 40px;
-    --zavod-products-columns: 5;
-    --zavod-products-gap: clamp(20px, 3.2vw, 64px);
     --zavod-product-height: 445px;
-    --zavod-development-columns: 2;
-    --zavod-development-gap: clamp(24px, 5vw, 96px);
     --zavod-form-padding: 60px 44px;
 
     > .design_banner > .container,
@@ -6330,19 +6325,16 @@ $satis_light: #A9EDE2;
         > .container {
             padding-block: var(--zavod-section-space) !important;
 
-            // В HTML перед видимым заголовком есть пустой h2 от CMS.
-            > h2[umi\:field-name="faq_title"]:not(:has(*)) {
+            // CMS выводит пустой заголовок перед видимым h2.
+            > h2[umi\:field-name="faq_title"]:has(+ h2) {
                 display: none;
             }
         }
 
         .blocks_wrapp {
-            display: grid !important;
             margin-bottom: 0;
 
             > .block {
-                width: auto;
-                max-width: none;
                 min-width: 0;
             }
         }
@@ -6359,6 +6351,7 @@ $satis_light: #A9EDE2;
         line-height: 1.2;
     }
 
+    // Первый экран.
     > #block_90370 {
         display: flex;
         align-items: center;
@@ -6412,37 +6405,37 @@ $satis_light: #A9EDE2;
         }
 
         .btn-primary {
-            background: #fff;
+            background-color: #fff;
             color: #254080;
 
             &:hover {
-                background: #e4ecf1;
+                background-color: #e4ecf1;
             }
         }
 
         .btn-secondary {
-            background: transparent;
+            background-color: transparent;
             color: #fff;
 
             &:hover {
-                background: #fff;
+                background-color: #fff;
                 color: #254080;
             }
         }
     }
 
+    // Показатели завода.
     > #id_90370 {
         > .container {
             padding-block: 0 !important;
         }
 
-        .blocks_wrapp {
-            grid-template-columns: repeat(var(--zavod-stats-columns), minmax(0, 1fr));
-            gap: 16px 24px;
+        .blocks_wrapp.column-5 {
+            justify-content: center;
         }
 
         .block {
-            background: #fff;
+            background-color: #fff;
             border-radius: 24px;
         }
 
@@ -6463,12 +6456,8 @@ $satis_light: #A9EDE2;
         }
     }
 
+    // Что мы производим.
     > #id_90374 {
-        .blocks_wrapp {
-            grid-template-columns: repeat(var(--zavod-products-columns), minmax(0, 1fr));
-            gap: 20px var(--zavod-products-gap);
-        }
-
         .block {
             overflow: hidden;
             border-radius: 20px;
@@ -6476,10 +6465,7 @@ $satis_light: #A9EDE2;
         }
 
         .inside {
-            display: grid;
-            grid-template-rows: minmax(76px, auto) auto minmax(56px, 1fr);
-            align-content: start;
-            justify-content: stretch;
+            justify-content: flex-start;
             gap: 12px;
             min-height: var(--zavod-product-height);
             padding: 12px 0 16px;
@@ -6490,26 +6476,37 @@ $satis_light: #A9EDE2;
             padding-inline: clamp(12px, 1.4vw, 29px);
         }
 
-        .title p {
-            margin: 0;
-            font-size: 17.6px !important;
-            font-weight: 600;
-            line-height: 1.2;
+        .title {
+            min-height: 76px;
+
+            p {
+                margin: 0;
+                font-size: 17.6px !important;
+                font-weight: 600;
+                line-height: 1.2;
+            }
         }
 
         .inside > .img {
+            flex: 0 0 auto;
             width: 100%;
             height: auto;
             aspect-ratio: 1;
 
             img {
                 display: block;
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
             }
         }
 
         .text {
-            display: grid;
+            display: flex;
+            flex: 1 0 auto;
             align-items: center;
+            justify-content: center;
+            min-height: 56px;
 
             p {
                 margin: 0;
@@ -6519,6 +6516,7 @@ $satis_light: #A9EDE2;
         }
     }
 
+    // Наше производство.
     > #block_90384 {
         display: flex;
         align-items: center;
@@ -6553,9 +6551,9 @@ $satis_light: #A9EDE2;
         }
 
         .btn-primary {
-            background-color: #0c54a0;
             border-color: #0c54a0;
             border-radius: 12px;
+            background-color: #0c54a0;
 
             &:hover {
                 background-color: #fff;
@@ -6564,33 +6562,23 @@ $satis_light: #A9EDE2;
         }
     }
 
+    // Разработка оборудования.
     > #id_90438 {
-        .blocks_wrapp {
-            grid-template-columns: repeat(var(--zavod-development-columns), minmax(0, 1fr));
-            gap: 24px var(--zavod-development-gap);
-        }
-
         .block {
             border-radius: 24px;
         }
 
         .inside {
-            display: grid;
-            grid-template-areas: "title title" "text image";
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            grid-template-rows: auto 1fr;
-            justify-content: stretch;
+            flex-flow: row wrap;
+            justify-content: flex-start;
+            align-content: flex-start;
             align-items: center;
             gap: 24px;
             padding: clamp(20px, 2.2vw, 40px);
         }
 
-        .block:nth-child(2) .inside {
-            grid-template-areas: "title title" "image text";
-        }
-
         .title {
-            grid-area: title;
+            flex: 0 0 100%;
             padding: 8px 0 8px 12px;
             border-left: 3px solid #0c54a0;
 
@@ -6601,11 +6589,27 @@ $satis_light: #A9EDE2;
             }
         }
 
+        .inside > .img,
         .text {
-            grid-area: text;
-            align-self: start;
+            flex: 1 1 calc((100% - 24px) / 2);
             min-width: 0;
-            overflow-wrap: anywhere;
+        }
+
+        .inside > .img {
+            order: 2;
+            height: auto;
+
+            img {
+                display: block;
+                height: auto;
+                border-radius: 20px;
+            }
+        }
+
+        .text {
+            order: 1;
+            align-self: flex-start;
+            overflow-wrap: break-word;
 
             > p:first-child {
                 font-size: clamp(16px, 1.05vw, 20px) !important;
@@ -6622,19 +6626,18 @@ $satis_light: #A9EDE2;
             }
         }
 
-        .inside > .img {
-            grid-area: image;
-            width: 100%;
-            height: auto;
+        .block:nth-child(2) {
+            .inside > .img {
+                order: 1;
+            }
 
-            img {
-                display: block;
-                height: auto;
-                border-radius: 20px;
+            .text {
+                order: 2;
             }
         }
     }
 
+    // Документация для проектировщиков.
     > #block_90441 {
         position: relative;
         isolation: isolate;
@@ -6710,6 +6713,7 @@ $satis_light: #A9EDE2;
         }
     }
 
+    // Контроль качества и испытания.
     > #block_90448 {
         position: relative;
         isolation: isolate;
@@ -6725,8 +6729,10 @@ $satis_light: #A9EDE2;
             inset: 0 auto 0 0;
             z-index: -1;
             width: 47%;
-            background: center / cover no-repeat;
             background-image: inherit;
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
             content: "";
         }
 
@@ -6754,6 +6760,7 @@ $satis_light: #A9EDE2;
         }
     }
 
+    // Изготовленное оборудование на объектах.
     > section:has(.project_slider) {
         margin-top: 0 !important;
         padding: var(--zavod-section-space) 0 !important;
@@ -6763,35 +6770,35 @@ $satis_light: #A9EDE2;
             text-align: center;
         }
 
-        .project_slider {
-            .card {
-                overflow: hidden;
-                border: 0;
-                border-radius: 12px;
-                background: #fff;
-                box-shadow: 0 4px 14px rgba(0, 0, 0, .08);
+        .project_slider .card {
+            overflow: hidden;
+            border: 0;
+            border-radius: 12px;
+            background-color: #fff;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, .08);
 
-                img {
-                    display: block;
-                    width: 100%;
-                    aspect-ratio: 1;
-                    object-fit: cover;
-                }
+            img {
+                display: block;
+                width: 100%;
+                aspect-ratio: 1;
+                object-fit: cover;
+            }
 
-                .fw-bold {
-                    margin-bottom: 10px;
-                    font-size: 14px;
-                    font-weight: 500 !important;
-                    line-height: 1.35;
-                }
+            .fw-bold {
+                margin-bottom: 10px;
+                font-size: 14px;
+                font-weight: 500 !important;
+                line-height: 1.35;
             }
         }
     }
 
+    // Баннеры перед формой.
     > section.tw-container {
         margin-block: 24px;
     }
 
+    // Форма заявки.
     > #form {
         margin-top: 0 !important;
         padding: 8px 0 var(--zavod-section-space);
