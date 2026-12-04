@@ -6291,8 +6291,6 @@ $satis_light: #A9EDE2;
 }
 
 .zavod {
-    --zavod-width: 1536px;
-    --zavod-gutter: 24px;
     --zavod-section-space: 48px;
     --zavod-title-size: 30px;
     --zavod-hero-height: 672px;
@@ -6303,21 +6301,6 @@ $satis_light: #A9EDE2;
     --zavod-stat-size: 40px;
     --zavod-product-height: 445px;
     --zavod-form-padding: 60px 44px;
-
-    > .design_banner > .container,
-    > section > .container,
-    > section.tw-container,
-    > #form > .container {
-        box-sizing: border-box;
-        width: calc(100% - 2 * var(--zavod-gutter));
-        max-width: var(--zavod-width);
-        margin-inline: auto;
-        padding-inline: 0;
-    }
-
-    > .design_banner > .container > .row {
-        margin-inline: 0;
-    }
 
     > .plashki_news {
         margin-bottom: 0 !important;
@@ -6360,7 +6343,6 @@ $satis_light: #A9EDE2;
 
         .left {
             gap: 20px;
-            padding-inline: 0;
         }
 
         h1 {
@@ -6435,8 +6417,8 @@ $satis_light: #A9EDE2;
         }
 
         .block {
-            background-color: #fff;
             border-radius: 24px;
+            background-color: #fff;
         }
 
         .inside {
@@ -6639,26 +6621,28 @@ $satis_light: #A9EDE2;
 
     // Документация для проектировщиков.
     > #block_90441 {
-        position: relative;
-        isolation: isolate;
-        display: flex;
-        align-items: center;
-        box-sizing: border-box;
-        width: calc(100% - 2 * var(--zavod-gutter));
-        max-width: var(--zavod-width);
-        min-height: 172px;
-        margin: 0 auto var(--zavod-section-space);
-        padding: 24px clamp(20px, 3vw, 50px);
-        overflow: hidden;
-        border-radius: 20px;
+        margin-bottom: var(--zavod-section-space);
+        background-color: transparent !important;
 
         > .container {
-            width: 100%;
+            position: relative;
+            isolation: isolate;
+            display: flex;
+            align-items: center;
+            min-height: 172px;
+            overflow: hidden;
+            border-radius: 20px;
+            background-color: #e4ecf1;
+        }
+
+        > .container > .row {
+            flex: 1 1 100%;
+            padding: 24px clamp(12px, 2.6vw, 38px);
         }
 
         .left {
             width: 100%;
-            padding-inline: 0;
+            gap: 12px;
         }
 
         h1 {
