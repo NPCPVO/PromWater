@@ -557,6 +557,16 @@ input[type="search"]::-webkit-search-results-decoration { display: none; }
                 color: #fff;
             }
         }
+        .header_top_menu{
+            .btn-outline-primary:nth-of-type(2){
+                background-color: $red;
+                color: #fff;
+                &:hover{
+                    border-color: $red;
+                    color: $red;
+                }
+            }
+        }
     }
 }
 
