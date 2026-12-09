@@ -558,7 +558,7 @@ input[type="search"]::-webkit-search-results-decoration { display: none; }
             }
         }
         .header_top_menu{
-            .btn-outline-primary:nth-of-type(2){
+            .btn-outline-primary:nth-of-type(3){
                 background-color: $red;
                 color: #fff;
                 &:hover{
@@ -568,6 +568,7 @@ input[type="search"]::-webkit-search-results-decoration { display: none; }
             }
         }
     }
+
 }
 
 .header__link {
