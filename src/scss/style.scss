@@ -545,7 +545,15 @@ input[type="search"]::-webkit-search-results-decoration { display: none; }
         }
     }
     .header_top_menu{
-        .btn-outline-primary:nth-of-type(1){
+        .btn-outline-primary{
+            border-color: #00A0E3;
+            color: #00A0E3;
+            &:hover{
+                background-color: #00A0E3;
+                color: #fff;
+            }
+        }
+        .btn-outline-primary:nth-of-type(2){
             background-color: #00A0E3;
             color: #fff;
             &:hover{
@@ -569,6 +577,7 @@ input[type="search"]::-webkit-search-results-decoration { display: none; }
         .header_top_menu{
             .btn-outline-primary:nth-of-type(1){
                 border-color: $red;
+                background-color: transparent;
                 color: $red;
                 &:hover{
                     background-color: $red;
