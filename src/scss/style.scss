@@ -544,7 +544,16 @@ input[type="search"]::-webkit-search-results-decoration { display: none; }
             }
         }
     }
-
+    .header_top_menu{
+        .btn-outline-primary:nth-of-type(1){
+            background-color: #00A0E3;
+            color: #fff;
+            &:hover{
+                border-color: #00A0E3;
+                color: #00A0E3;
+            }
+        }
+    }
     &-distribution{
         $red: #D34A3C;
         $liteblue: #ECEDF3;
@@ -558,12 +567,58 @@ input[type="search"]::-webkit-search-results-decoration { display: none; }
             }
         }
         .header_top_menu{
+            .btn-outline-primary:nth-of-type(1){
+                border-color: $red;
+                color: $red;
+                &:hover{
+                    background-color: $red;
+                    color: #fff;
+                }
+            }
+            .btn-outline-primary:nth-of-type(2){
+                border-color: $red;
+                color: $red;
+                &:hover{
+                    background-color: $red;
+                    color: #fff;
+                }
+            }
             .btn-outline-primary:nth-of-type(3){
                 background-color: $red;
                 color: #fff;
                 &:hover{
                     border-color: $red;
                     color: $red;
+                }
+            }
+        }
+    }
+
+    &-inginiring{
+        .header_top_menu{
+            .btn-outline-primary:nth-of-type(1){
+                border-color: $primary;
+                background-color: $primary;
+                color: #fff;
+                &:hover{
+                    background-color: #fff;
+                    color: $primary;
+                }
+            }
+            .btn-outline-primary:nth-of-type(2){
+                border-color: $primary;
+                color: $primary;
+                &:hover{
+                    background-color: $primary;
+                    color: #fff;
+                }
+            }
+            .btn-outline-primary:nth-of-type(3){
+                border-color: $primary;
+                color: $primary;
+                &:hover{
+                    background-color: $primary;
+                    color: #fff;
                 }
             }
         }
