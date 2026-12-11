@@ -587,6 +587,7 @@ input[type="search"]::-webkit-search-results-decoration { display: none; }
             .btn-outline-primary:nth-of-type(2){
                 border-color: $red;
                 color: $red;
+                background-color: transparent;
                 &:hover{
                     background-color: $red;
                     color: #fff;
