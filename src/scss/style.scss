@@ -1118,6 +1118,14 @@ input[type="search"]::-webkit-search-results-decoration { display: none; }
         }
     }
 }
+@media(min-width: 1536px){
+    .header-distribution{
+        .link_row{
+            flex-direction: row !important;
+        }
+    }
+
+}
 
 //
 // Social Section
