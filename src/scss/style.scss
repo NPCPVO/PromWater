@@ -580,7 +580,10 @@ input[type="search"]::-webkit-search-results-decoration { display: none; }
                 border-color: $red;
                 background-color: transparent;
                 color: $red;
+                outline: none;
+                box-shadow: none;
                 &:hover{
+                    border-color: $red;
                     background-color: $red;
                     color: #fff;
                 }
@@ -590,11 +593,13 @@ input[type="search"]::-webkit-search-results-decoration { display: none; }
                 color: $red;
                 background-color: transparent;
                 &:hover{
+                    border-color: $red;
                     background-color: $red;
                     color: #fff;
                 }
             }
             .btn-outline-primary:nth-of-type(3){
+                border-color: $red;
                 background-color: $red;
                 color: #fff;
                 &:hover{
