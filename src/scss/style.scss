@@ -1129,7 +1129,7 @@ input[type="search"]::-webkit-search-results-decoration { display: none; }
     .header{
         .header__link{
             .header__link-text{
-                display: none;
+                display: none !important;
             }
         }
     }
