@@ -570,6 +570,7 @@ input[type="search"]::-webkit-search-results-decoration { display: none; }
             border-color: $red;
             color: $red;
             &:hover{
+                border-color: $red;
                 background-color: $red;
                 color: #fff;
             }
@@ -1118,7 +1119,7 @@ input[type="search"]::-webkit-search-results-decoration { display: none; }
 }
 
 @media (min-width: 1199px) and (max-width: 1280px){
-    .header-distribution{
+    .header{
         .header__logo small{
             display: none !important;
         }
