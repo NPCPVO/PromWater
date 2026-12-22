@@ -644,6 +644,11 @@ input[type="search"]::-webkit-search-results-decoration { display: none; }
                 }
             }
         }
+        .header__logo{
+            small{
+                font-size:12px;
+            }
+        }
     }
 
     .underlogo_text{
@@ -1147,7 +1152,20 @@ input[type="search"]::-webkit-search-results-decoration { display: none; }
     }
 
 }
-
+@media (min-width: 1536px) and (max-width: 1920px){
+    .header-distribution{
+        .header__logo small{
+            display: none;
+        }
+    }
+}
+@media (min-width: 1280px) and (max-width: 1400px){
+    .header-distribution{
+        .header__logo small{
+            display: none;
+        }
+    }
+}
 //
 // Social Section
 //
