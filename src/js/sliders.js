@@ -102,7 +102,7 @@ window.site.sliders = {
             $(".projectbig_slider").not('.slick-initialized').slick({
                 lazyLoad: 'progressive',
                 slidesToShow: 2,
-                autoplay: true,
+                autoplay: false,
                 dots: true,
                 responsive: [
 
