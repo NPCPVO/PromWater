@@ -99,6 +99,34 @@ window.site.sliders = {
                 ]
             });
 
+            $(".projectbig_slider").not('.slick-initialized').slick({
+                lazyLoad: 'progressive',
+                slidesToShow: 2,
+                autoplay: true,
+                dots: true,
+                responsive: [
+
+                    {
+                        breakpoint: 1920,
+                        settings: {
+                            slidesToShow: 2
+                        }
+                    },
+                    {
+                        breakpoint: 1024,
+                        settings: {
+                            slidesToShow: 2
+                        }
+                    },
+
+                    {
+                        breakpoint: 767,
+                        settings: {
+                            slidesToShow: 1
+                        }
+                    }
+                ]
+            });
 
             $(".four-slide__slider .slider-preview").not('.slick-initialized').slick({
                 autoplay: false,
