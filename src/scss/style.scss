@@ -2611,6 +2611,15 @@ a.product__prop:hover {
         height: 100%;
         justify-content: center;
     }
+    &__title {
+        font-size: calc(1.3rem + 0.6vw);
+        font-weight: 500;
+        line-height: 1.2;
+
+        @media (min-width: 1200px) {
+            font-size: 1.75rem;
+        }
+    }
 
     &__image{
         position: absolute;
