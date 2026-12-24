@@ -34,33 +34,50 @@
 }
 
 .projectbig_slider {
+    background-color: transparent;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
 
-    .referent__item {
-        padding: 15px;
-        border-radius: 16px;
-    }
+    > .slick-list {
+        background-color: transparent;
 
-    .referent__title {
-        font-size: 20px;
-    }
+        > .slick-track {
+            display: flex;
 
-    .four-slider_preview {
-        height: 250px;
-        border-radius: 16px;
-    }
+            > .slick-slide {
+                height: auto;
 
-    .referent__prop {
-
-        &__name,
-        &__value {
-            font-size: 14px;
+                > div {
+                    height: 100%;
+                }
+            }
         }
     }
 
+    .referent__item {
+        background-color: #DFEBF4;
+        border: 2px solid #fff;
+        border-radius: 24px;
+        padding: 30px;
+        height: 100%;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, .1);
+
+        > .row {
+            column-gap: 0 !important;
+
+            > div {
+                min-width: 0;
+            }
+        }
+    }
+
+    .four-slide__slider {
+        background-color: transparent;
+    }
+
     .referent__more_btn {
-        min-height: 50px;
-        font-size: 16px;
-        border-radius: 12px;
+        margin-top: 16px;
     }
 }
 .distribution{

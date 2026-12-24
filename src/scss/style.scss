@@ -7189,10 +7189,13 @@ $satis_light: #A9EDE2;
         }
     }
     .projectbig_slider{
-        background-color: #DFEBF4;
+
         border: 2px solid #fff;
         border-radius: 24px;
         box-shadow: 0 4px 10px rgba(0, 0, 0, .1);
+        .referent__item{
+            background-color: #DFEBF4;
+        }
     }
 }
 
