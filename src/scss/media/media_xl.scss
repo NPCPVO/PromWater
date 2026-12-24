@@ -141,6 +141,20 @@
         min-height: 60px;
     }
 }
+.banner_hulf {
+
+    > .container > .row {
+        min-height: 420px;
+    }
+
+    .left {
+        padding: 35px 30px !important;
+
+        .btn {
+            min-height: 60px;
+        }
+    }
+}
 .zavod {
     --zavod-section-space: 36px;
     --zavod-title-size: 27px;
