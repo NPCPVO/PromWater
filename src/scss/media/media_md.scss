@@ -498,24 +498,26 @@ body {
     }
 }
 .banner_hulf {
-    min-height: 0;
 
-    &::before {
-        position: relative;
-        display: block;
-        width: 100%;
-        height: auto;
-        aspect-ratio: 933 / 491;
+    > .container > .row {
+        min-height: 0;
     }
 
-    > .container {
-        > .row {
-            min-height: 0;
+    .img {
+        flex: 0 0 auto;
+        width: 100%;
+
+        img {
+            position: static;
+            width: 100%;
+            height: auto;
         }
     }
 
     .left {
-        padding: 35px 15px !important;
+        flex: 0 0 auto;
+        width: 100%;
+        padding: 35px 25px !important;
 
         .text-block {
             max-width: 100%;
