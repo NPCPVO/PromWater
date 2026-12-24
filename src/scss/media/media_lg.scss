@@ -259,4 +259,19 @@
             min-height: 280px;
         }
     }
+    #id_91011.plashki_news {
+        .blocks_wrapp {
+            .block {
+                .inside {
+                    min-height: 160px;
+                    padding: 90px 8px 15px;
+
+                    .title p {
+                        font-size: 16px !important;
+                        line-height: 22px;
+                    }
+                }
+            }
+        }
+    }
 }

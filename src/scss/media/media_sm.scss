@@ -709,4 +709,24 @@ img{
             }
         }
     }
+    #id_91011.plashki_news {
+        .blocks_wrapp.column-4 {
+            gap: 20px;
+
+            .block {
+                flex-basis: calc(50% - 10px);
+                max-width: calc(50% - 10px);
+
+                .inside {
+                    min-height: 170px;
+                    padding: 92px 12px 15px;
+
+                    .title p {
+                        font-size: 18px !important;
+                        line-height: 24px;
+                    }
+                }
+            }
+        }
+    }
 }
