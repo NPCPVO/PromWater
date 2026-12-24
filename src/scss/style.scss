@@ -6371,6 +6371,24 @@ $satis_light: #A9EDE2;
     }
 }
 
+.banner_hulf {
+    min-height: 420px;
+
+    > .container {
+        > .row {
+            min-height: 420px;
+        }
+    }
+
+    .left {
+        padding: 35px 0 35px 30px !important;
+
+        .btn {
+            min-height: 60px;
+        }
+    }
+}
+
 .distribution{
     $red: #D34A3C;
     $liteblue: #ECEDF3;

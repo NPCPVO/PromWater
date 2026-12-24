@@ -80,6 +80,35 @@
         margin-top: 16px;
     }
 }
+
+.banner_hulf {
+    min-height: 0;
+
+    &::before {
+        position: relative;
+        display: block;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 933 / 491;
+    }
+
+    > .container {
+        > .row {
+            min-height: 0;
+        }
+    }
+
+    .left {
+        padding: 25px 15px !important;
+
+        .btn {
+            min-height: 50px;
+            font-size: 16px;
+            border-radius: 12px;
+        }
+    }
+}
+
 .distribution{
 
     #id_88882.plashki_news,

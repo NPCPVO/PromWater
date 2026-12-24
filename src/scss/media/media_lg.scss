@@ -154,6 +154,25 @@
         min-height: 60px;
     }
 }
+
+.banner_hulf {
+    min-height: 400px;
+
+    > .container {
+        > .row {
+            min-height: 400px;
+        }
+    }
+
+    .left {
+        padding: 30px 0 30px 25px !important;
+
+        .btn {
+            min-height: 60px;
+        }
+    }
+}
+
 .distribution{
 
     #id_88882.plashki_news,
