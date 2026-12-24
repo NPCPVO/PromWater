@@ -206,3 +206,30 @@
         min-height: 44px;
     }
 }
+.ingeniring{
+    #block_91006 {
+        padding: 40px 0;
+
+        .left {
+            .text-block {
+                margin-top: 20px;
+
+                p {
+                    line-height: 24px;
+                }
+            }
+
+            > .d-flex.flex-wrap {
+                width: 100%;
+                margin-top: 25px;
+                flex-direction: column;
+            }
+
+            .btn {
+                min-width: 0;
+                width: 100%;
+                padding: 12px 15px;
+            }
+        }
+    }
+}

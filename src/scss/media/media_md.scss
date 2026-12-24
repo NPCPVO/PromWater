@@ -606,6 +606,21 @@ body {
         row-gap: 12px;
     }
 }
+.ingeniring{
+    #block_91006 {
+        padding: 50px 0;
 
+        .left {
+            .text-block {
+                margin-top: 20px;
+                line-height: 26px;
+            }
+
+            > .d-flex.flex-wrap {
+                margin-top: 30px;
+            }
+        }
+    }
+}
 
 
