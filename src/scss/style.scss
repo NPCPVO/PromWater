@@ -6321,7 +6321,6 @@ $satis_light: #A9EDE2;
         align-items: center;
         justify-content: center;
         text-align: center;
-        width: 222px;
         max-width: 100%;
         min-height: 78px;
         padding: 12px 20px;
@@ -6331,7 +6330,7 @@ $satis_light: #A9EDE2;
         color: #fff;
         font-size: 18px;
         transition: .3s;
-
+        margin-top: 10px;
         &:hover {
             background-color: #022C52;
             border-color: #022C52;
@@ -7189,12 +7188,11 @@ $satis_light: #A9EDE2;
         }
     }
     .projectbig_slider{
-
-        border: 2px solid #fff;
-        border-radius: 24px;
-        box-shadow: 0 4px 10px rgba(0, 0, 0, .1);
         .referent__item{
             background-color: #DFEBF4;
+            border: 2px solid #fff;
+            border-radius: 24px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, .1);
         }
     }
 }
