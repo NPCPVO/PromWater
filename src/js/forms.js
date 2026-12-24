@@ -2,6 +2,9 @@ import bootstrap from "bootstrap";
 import IMask from 'imask';
 import "./libs/jquery.autocomplete.min";
 
+const maskInstances = new WeakMap();
+
+
 window.site.forms = {
 
     init: function () {
@@ -43,7 +46,7 @@ window.site.forms = {
 
                     if (response.status === 'ok' || response?.data && !response?.data?.error) {
                         site.forms.showThanksPopup();
-
+                        site.forms.resetForm($form);
                         if ($form.data('redirect-on-success')) {
                             setTimeout(() => window.location.replace($form.data('redirect-on-success')), 4000);
                         }
@@ -118,8 +121,6 @@ window.site.forms = {
     },
 
     initInputs: function () {
-
-        const maskInstances = new Map();
 
         require.async('../scss/libs/phone-country-flags.scss');
 
@@ -198,6 +199,38 @@ window.site.forms = {
         } else {
             $target.fadeOut(100);
         }
+    },
+
+    resetForm: function ($form) {
+        // Сбрасываем значения полей
+        $form.get(0).reset();
+
+        // Убираем классы валидации Bootstrap
+        $form.removeClass('was-validated');
+        $form.find('.is-valid, .is-invalid')
+            .removeClass('is-valid is-invalid');
+
+        // Удаляем сообщения об ошибках
+        $form.find('.invalid-feedback').remove();
+
+        // Сбрасываем пользовательскую валидацию
+        $form.find('input, textarea, select').each((_, el) => {
+            el.setCustomValidity('');
+        });
+
+        // Очищаем маску телефона
+        $form.find('.js-phone-input').each((_, input) => {
+            const mask = maskInstances.get(input);
+
+            if (mask) {
+                mask.value = '';
+            }
+        });
+
+        // Возвращаем исходный текст загрузки файла
+        $form.find('.js-file-input').each((_, input) => {
+            $form.find(`label[for="${input.id}"]`).text('Загрузить файл');
+        });
     },
 
     showThanksPopup: function () {
