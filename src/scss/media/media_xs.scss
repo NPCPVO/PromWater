@@ -26,7 +26,43 @@
         }
     }
 }
+.projectbig_section {
 
+    .section-title {
+        font-size: 22px;
+    }
+}
+
+.projectbig_slider {
+
+    .referent__item {
+        padding: 15px;
+        border-radius: 16px;
+    }
+
+    .referent__title {
+        font-size: 20px;
+    }
+
+    .four-slider_preview {
+        height: 250px;
+        border-radius: 16px;
+    }
+
+    .referent__prop {
+
+        &__name,
+        &__value {
+            font-size: 14px;
+        }
+    }
+
+    .referent__more_btn {
+        min-height: 50px;
+        font-size: 16px;
+        border-radius: 12px;
+    }
+}
 .distribution{
 
     #id_88882.plashki_news,

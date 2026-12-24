@@ -139,7 +139,16 @@
         }
     }
 }
+.projectbig_slider {
 
+    .referent__item {
+        padding: 25px;
+    }
+
+    .four-slider_preview {
+        height: 350px;
+    }
+}
 .zavod {
     --zavod-section-space: 42px;
     --zavod-hero-height: 570px;
